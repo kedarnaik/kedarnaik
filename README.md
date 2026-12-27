@@ -2,7 +2,7 @@
 
 **Senior full stack developer, C# and .NET. UK.**
 
-I have spent 14+ years building enterprise software, industrial applications and hardware integrations. I like practical tools that help teams see what went wrong and decide what to do next.
+I have spent 14+ years building enterprise software, office automations, industrial applications and hardware integrations. I like practical tools that help teams see what went wrong and decide what to do next.
 
 ## Featured project: [OpsPilot-AI](https://github.com/kedarnaik/OpsPilot-AI)
 
