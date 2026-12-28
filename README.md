@@ -1,6 +1,6 @@
 # Kedar Naik
 
-**Senior full stack developer, C# and .NET. UK.**
+**Senior full stack developer, C# and .NET, Product Owner.**
 
 I have spent 14+ years building enterprise software, office automations, industrial applications and hardware integrations. I like practical tools that help teams see what went wrong and decide what to do next.
 
