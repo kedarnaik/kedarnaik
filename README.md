@@ -18,10 +18,6 @@ It is a demo: the telemetry is simulated and it has not been connected to live e
 
 **In progress:** Fault Replay, a browser version where you investigate a simulated vehicle fault yourself.
 
-## Also here
-
-[agent-demo](https://github.com/kedarnaik/agent-demo): a travel-planning AI agent with tool use and document retrieval, as a Python command-line app and a Next.js web app. Flights and hotels are mock data.
-
 ## Tools I use
 
 C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Python · FastAPI · GitHub Actions
