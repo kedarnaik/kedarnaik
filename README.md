@@ -4,6 +4,16 @@
 
 I have spent 14+ years building enterprise software, office automations, industrial applications and hardware integrations. I like practical tools that help teams see what went wrong and decide what to do next.
 
+## Commercial work: [DhiMed Health Kiosk](https://github.com/kedarnaik/DhiMed-Health-Kiosk)
+
+A healthcare kiosk and clinic management platform. As Developer and Product Owner (April 2023 to December 2024), I owned the roadmap, worked with hardware manufacturers and delivered it to multiple clients.
+
+- **Deployed:** four kiosks, including one in a primary health centre
+- **Connected devices:** Bluetooth, OCR and NFC, with 50 metrics captured from the smart scale alone
+- **Stack:** Flutter for Android and web, Python with FastAPI, MongoDB and MySQL
+
+The source code is private. The repository documents the product and my part in it.
+
 ## Featured project: [OpsPilot-AI](https://github.com/kedarnaik/OpsPilot-AI)
 
 A warehouse vehicle starts to overheat. OpsPilot-AI spots it, explains why it was flagged, and opens one incident to work through.
@@ -20,7 +30,7 @@ It is a demo: the telemetry is simulated and it has not been connected to live e
 
 ## Tools I use
 
-C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Python · FastAPI · GitHub Actions
+C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Python · FastAPI · GitHub Actions · Flutter · MongoDB · MySQL · Bluetooth
 
 ## Get in touch
 
