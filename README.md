@@ -9,7 +9,7 @@ I have spent 14+ years building enterprise software, office automations, industr
 A healthcare kiosk and clinic management platform. As Developer and Product Owner (April 2023 to December 2024), I owned the roadmap, worked with hardware manufacturers and delivered it to multiple clients.
 
 - **Deployed:** four kiosks, including one in a primary health centre
-- **Connected devices:** Bluetooth, OCR and NFC, with 50 metrics captured from the smart scale alone
+- **Connected devices:** Bluetooth, OCR and NFC, with 70+ parameters captured
 - **Stack:** Flutter for Android and web, Python with FastAPI, MongoDB and MySQL
 
 The source code is private. The repository documents the product and my part in it.
@@ -30,7 +30,7 @@ It is a demo: the telemetry is simulated and it has not been connected to live e
 
 ## Tools I use
 
-C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Python · FastAPI · GitHub Actions · Flutter · MongoDB · MySQL · Bluetooth
+C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Python · FastAPI · GitHub Actions · Flutter · MongoDB · MySQL · n8n · Office automation · Windows Forms
 
 ## Get in touch
 
