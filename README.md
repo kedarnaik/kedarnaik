@@ -4,7 +4,22 @@
 
 I have spent 14+ years building enterprise software, office automations, industrial applications and hardware integrations. I like practical tools that help teams see what went wrong and decide what to do next.
 
-## Commercial work: [DhiMed Health Kiosk](https://github.com/kedarnaik/DhiMed-Health-Kiosk)
+## Commercial work:
+## AI Lead Research Agent
+
+I built a self-hosted research agent that identifies organisations showing potential demand for enterprise survey and customer experience software.
+
+The workflow monitors public procurement notices, corporate announcements and business initiatives to identify potential opportunities. It distinguishes early buying signals from formal procurement activity.
+
+- Automated web research using a private search backend
+- Evidence-based lead qualification and scoring
+- Duplicate detection and relevance filtering
+- Source traceability and human review
+- Containerised deployment with isolated code execution
+
+**Technology:** n8n · Docker · SearXNG · JavaScript · REST APIs · mTLS
+
+[DhiMed Health Kiosk](https://github.com/kedarnaik/DhiMed-Health-Kiosk)
 
 A healthcare kiosk and clinic management platform. As Developer and Product Owner (April 2023 to December 2024), I owned the roadmap, worked with hardware manufacturers and delivered it to multiple clients.
 
