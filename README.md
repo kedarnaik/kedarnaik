@@ -19,7 +19,7 @@ The workflow monitors public procurement notices, corporate announcements and bu
 
 **Technology:** n8n · Docker · SearXNG · JavaScript · REST APIs · mTLS
 
-[DhiMed Health Kiosk](https://github.com/kedarnaik/DhiMed-Health-Kiosk)
+## [DhiMed Health Kiosk](https://github.com/kedarnaik/DhiMed-Health-Kiosk)
 
 A healthcare kiosk and clinic management platform. As Developer and Product Owner (April 2023 to December 2024), I owned the roadmap, worked with hardware manufacturers and delivered it to multiple clients.
 
